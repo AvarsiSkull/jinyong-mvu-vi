@@ -1,0 +1,107 @@
+{
+  "name": "Kim Dung Thập Ngũ Bộ MVU丨AvarsiSkull Dịch",
+  "version": "1.5.0",
+  "count": 1983,
+  "parts": [
+    {
+      "file": "part-01.json",
+      "count": 100,
+      "sha256": "48ab2fa80fb2d779d4c59676af0257e4cc4e4dabfe25694961bd3e2ca4c342fa"
+    },
+    {
+      "file": "part-02.json",
+      "count": 100,
+      "sha256": "46340538d2585c3a991f94f644559b0f2d00a694c495c83b1fcffb6769d309de"
+    },
+    {
+      "file": "part-03.json",
+      "count": 100,
+      "sha256": "5cfd6f19a51912e4320be523fdaf762ad4f06ad480196991a8921a26f53461eb"
+    },
+    {
+      "file": "part-04.json",
+      "count": 100,
+      "sha256": "ddb8a9e1d5bcb0240c1eacb0e308aa359aeae75fb9ec6de9efd468fd7101bbd3"
+    },
+    {
+      "file": "part-05.json",
+      "count": 100,
+      "sha256": "f60fa55f4dc64e7110dedb184eda27a0a3c21b4922363b04eb9b78e4ff801a92"
+    },
+    {
+      "file": "part-06.json",
+      "count": 100,
+      "sha256": "1186594ff95c7bf654faf55af4b1cc9b742dc8fe604a1c1e3d277e627cfde210"
+    },
+    {
+      "file": "part-07.json",
+      "count": 100,
+      "sha256": "63d7176b11c377adcbb352f5ebd8ceac61ba8a1f47a418a1da7f0fd3c5afafe4"
+    },
+    {
+      "file": "part-08.json",
+      "count": 100,
+      "sha256": "eb7c84d2f391c9897164891c7b82ea9e803b93e9753cb5ca4398db50e6194475"
+    },
+    {
+      "file": "part-09.json",
+      "count": 100,
+      "sha256": "62e18d5d7ff84939a338f7cdebce055c7a3c5a07a1873d3c1200b124f2e5d1bd"
+    },
+    {
+      "file": "part-10.json",
+      "count": 100,
+      "sha256": "1a0842bf57f235dc5c3709a1ab5fde6b576a2d5b06786a373006ace57d988d31"
+    },
+    {
+      "file": "part-11.json",
+      "count": 100,
+      "sha256": "7ebbf703425946874aa93f53e5ec79ec7ed7a506b703fb59ca9a03deb5b0ecb4"
+    },
+    {
+      "file": "part-12.json",
+      "count": 100,
+      "sha256": "9af741c724d72e6ef22892c29b09a7447dcd7c21f05a0902b378aa40a0dfd09c"
+    },
+    {
+      "file": "part-13.json",
+      "count": 100,
+      "sha256": "23cc7de5b54d866f7458ca3c5ec6b4ac648727438fe1705a3faac70313fb6a77"
+    },
+    {
+      "file": "part-14.json",
+      "count": 100,
+      "sha256": "0e2244488dff5ff703ba3f4bed06be34784271a5f493d391343451354c019dbb"
+    },
+    {
+      "file": "part-15.json",
+      "count": 100,
+      "sha256": "0ccc99badf950e44eb1155fdbd7437c1984e6415f4611bd9cac0f276dd462e8c"
+    },
+    {
+      "file": "part-16.json",
+      "count": 100,
+      "sha256": "bbbbc54ae59bfa24bf77ab681aa04b3a4af06d3d3e34826599854568e79898cd"
+    },
+    {
+      "file": "part-17.json",
+      "count": 100,
+      "sha256": "fef41bfb6865080c12e64dccac3ab3b0c31e395d2d0937c103c14d115b3a2cdf"
+    },
+    {
+      "file": "part-18.json",
+      "count": 100,
+      "sha256": "94288113a25cf6ca796f99c0339cf98cab3c9042a4212e9fe47aabe02ca21559"
+    },
+    {
+      "file": "part-19.json",
+      "count": 100,
+      "sha256": "33e1d08d4837d35c682aec691fb8fd88979bdce81ad207a737a19c017d95ae38"
+    },
+    {
+      "file": "part-20.json",
+      "count": 83,
+      "sha256": "e5c892b5acd8d785b9b45cbfa0eabd0243c076306a3a981f1c2e1f856750c914"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "format": 1,
+  "product": "jinyong-jianghu",
+  "version": "1.5.1",
+  "scripts": [
+    {
+      "id": "025e5c6c-dc1f-5b4b-8497-141decf8e173",
+      "name": "mvu",
+      "sha256": "ee2140d4a2aef95f37939d55251cfac57c92c6a44b090031978345b514f8c113",
+      "enabled": true,
+      "info": "",
+      "button": {
+        "enabled": false,
+        "buttons": [
+          {
+            "name": "Xử lý lại biến",
+            "visible": false
+          },
+          {
+            "name": "Đọc lại biến khởi tạo",
+            "visible": false
+          },
+          {
+            "name": "Chụp nhanh tầng",
+            "visible": false
+          },
+          {
+            "name": "Diễn lại tầng",
+            "visible": false
+          },
+          {
+            "name": "Thử lại phân tích mô hình bổ sung",
+            "visible": false
+          },
+          {
+            "name": "Hiệu chỉnh tăng dần phân tích mô hình bổ sung",
+            "visible": false
+          },
+          {
+            "name": "Xóa biến tầng cũ",
+            "visible": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "4c43cfcf-987d-5015-93bf-95570bd6ac55",
+      "name": "Quy tắc Kim Dung MVU",
+      "sha256": "4b0b755db8f7c73dad82eb35b31888cad9a56bcd3911b8ebfa99910a9a5d41b5",
+      "enabled": true,
+      "info": "",
+      "button": {
+        "enabled": false,
+        "buttons": []
+      }
+    },
+    {
+      "id": "3069c648-9360-554b-9a0f-e25556efd33a",
+      "name": "Tạo nhân vật mở đầu Kim Dung",
+      "sha256": "e56f6d894bac87db070efc65a97a0801378517cec5259bfaf97e8ee90ab168e9",
+      "enabled": true,
+      "info": "",
+      "button": {
+        "enabled": false,
+        "buttons": []
+      }
+    },
+    {
+      "id": "022811c1-6610-5731-8ec0-fadf3073ca3d",
+      "name": "Điều khiển cốt truyện Kim Dung",
+      "sha256": "ac5f81a4b8a8b4b1a6f0c775be4737be35356e0d7f07f155f431dcbb0ae9ec95",
+      "enabled": true,
+      "info": "",
+      "button": {
+        "enabled": false,
+        "buttons": []
+      }
+    },
+    {
+      "id": "ffdece56-b861-5af0-94cd-499c8432151a",
+      "name": "Tầng Kim Dung",
+      "sha256": "317798bc105cd695b1c6aec9ef561720045bd03df7d5ba26c8c13453b4f9ef39",
+      "enabled": true,
+      "info": "",
+      "button": {
+        "enabled": false,
+        "buttons": []
+      }
+    },
+    {
+      "id": "18e2cdf1-8c83-57a7-ac45-dc5958e81b9e",
+      "name": "Thanh trạng thái Kim Dung",
+      "sha256": "3e24169dc515893826d0b97e38885ab83a17e12c8a311b0a815c0a8405d060c4",
+      "enabled": true,
+      "info": "",
+      "button": {
+        "enabled": false,
+        "buttons": []
+      }
+    },
+    {
+      "id": "a8eae485-1fb1-5f02-89fc-20f0d8746534",
+      "name": "Kim Dung quan đồ · nhậm quan",
+      "sha256": "f727343d10f65810f26746b9da7214f13809fc30f119de9f8869553569650d39",
+      "enabled": true,
+      "info": "",
+      "button": {
+        "enabled": false,
+        "buttons": []
+      }
+    },
+    {
+      "id": "f66d1072-ee40-5779-8549-40493806fbf0",
+      "name": "Kim Dung quan đồ · thủ trát quan phủ",
+      "sha256": "884d32b81adcdb4f729ddc4a2f6dca4baeaad598af8197f14ebb974a201dcc2b",
+      "enabled": true,
+      "info": "",
+      "button": {
+        "enabled": false,
+        "buttons": []
+      }
+    },
+    {
+      "id": "6fc6336e-39c2-5c0c-bf44-0f813ffe19df",
+      "name": "Cập nhật phiên bản Kim Dung",
+      "sha256": "caa502554935b1ed2168b2fab63367bd4f1c603f952d73c7c75129a0554155c8",
+      "enabled": true,
+      "info": "",
+      "button": {
+        "enabled": false,
+        "buttons": []
+      }
+    }
+  ],
+  "regexes": [
+    {
+      "id": "4b948c1b-1ebd-5bb9-bab6-4276448f7ad6",
+      "scriptName": "Chính văn tầng Kim Dung",
+      "findRegex": "/(?<code>^(?:[ \\t]*>[ \\t]?)*[ \\t]*(?:(?:[-+*]|\\d+[.)])[ \\t]+)?(?<fence>\\x60{3,}|~{3,})[^\\n]*\\n[\\s\\S]*?(?:^(?:[ \\t]*>[ \\t]?)*[ \\t]*\\k<fence>[\\x60~]*[ \\t]*(?=\\r?$)|(?![\\s\\S]))|(?<ticks>\\x60+)(?!\\x60)[^\\r\\n]*?\\k<ticks>(?!\\x60)|<(?<htmlCode>pre|code)\\b[^>]*>[\\s\\S]*?<\\/\\k<htmlCode>\\s*>)|<\\/?(?:content|now_plot)\\s*>/gim",
+      "replaceString": "$1",
+      "trimStrings": [],
+      "placement": [
+        2
+      ],
+      "disabled": false,
+      "markdownOnly": true,
+      "promptOnly": false,
+      "runOnEdit": true,
+      "substituteRegex": 0,
+      "minDepth": null,
+      "maxDepth": null
+    },
+    {
+      "id": "97f3f015-e9f7-599a-bdbe-d70e5fbeea5c",
+      "scriptName": "Cập nhật biến tầng Kim Dung",
+      "findRegex": "/(?<code>^(?:[ \\t]*>[ \\t]?)*[ \\t]*(?:(?:[-+*]|\\d+[.)])[ \\t]+)?(?<fence>\\x60{3,}|~{3,})[^\\n]*\\n[\\s\\S]*?(?:^(?:[ \\t]*>[ \\t]?)*[ \\t]*\\k<fence>[\\x60~]*[ \\t]*(?=\\r?$)|(?![\\s\\S]))|(?<ticks>\\x60+)(?!\\x60)[^\\r\\n]*?\\k<ticks>(?!\\x60)|<(?<htmlCode>pre|code)\\b[^>]*>[\\s\\S]*?<\\/\\k<htmlCode>\\s*>)|<UpdateVariable\\s*>[\\s\\S]*?(?:<\\/UpdateVariable\\s*>|(?=<UpdateVariable\\s*>)|(?![\\s\\S]))/gim",
+      "replaceString": "$1",
+      "trimStrings": [],
+      "placement": [
+        2
+      ],
+      "disabled": false,
+      "markdownOnly": true,
+      "promptOnly": false,
+      "runOnEdit": true,
+      "substituteRegex": 0,
+      "minDepth": null,
+      "maxDepth": null
+    },
+    {
+      "id": "0ead14be-c526-5e79-a504-8f807f906423",
+      "scriptName": "Dọn chỗ giữ chỗ trạng thái tầng Kim Dung",
+      "findRegex": "/(?<code>^(?:[ \\t]*>[ \\t]?)*[ \\t]*(?:(?:[-+*]|\\d+[.)])[ \\t]+)?(?<fence>\\x60{3,}|~{3,})[^\\n]*\\n[\\s\\S]*?(?:^(?:[ \\t]*>[ \\t]?)*[ \\t]*\\k<fence>[\\x60~]*[ \\t]*(?=\\r?$)|(?![\\s\\S]))|(?<ticks>\\x60+)(?!\\x60)[^\\r\\n]*?\\k<ticks>(?!\\x60)|<(?<htmlCode>pre|code)\\b[^>]*>[\\s\\S]*?<\\/\\k<htmlCode>\\s*>)|<StatusPlaceHolderImpl\\s*\\/?>/gim",
+      "replaceString": "$1",
+      "trimStrings": [],
+      "placement": [
+        2
+      ],
+      "disabled": false,
+      "markdownOnly": true,
+      "promptOnly": false,
+      "runOnEdit": true,
+      "substituteRegex": 0,
+      "minDepth": null,
+      "maxDepth": null
+    }
+  ],
+  "notes": [
+    "Bản dịch tiếng Việt Kim Dung Thập Ngũ Bộ MVU (đã đồng bộ remote scripts & worldbook)."
+  ],
+  "world": {
+    "name": "Kim Dung Thập Ngũ Bộ MVU丨AvarsiSkull Dịch",
+    "version": "1.5.0",
+    "count": 1983,
+    "sha256": "b8142306d9604cd04c2b03cd60998c5ea94b9ce3bba743bfa01d3444ef03007e"
+  }
+}
