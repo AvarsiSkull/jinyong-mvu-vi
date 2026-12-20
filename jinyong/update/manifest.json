@@ -57,7 +57,7 @@
     {
       "id": "3069c648-9360-554b-9a0f-e25556efd33a",
       "name": "Tạo nhân vật mở đầu Kim Dung",
-      "sha256": "1ddc62ece6952e2eae07468da3bb76a14c771114a95bd035d056cfe6a0aa7ac0",
+      "sha256": "3747b46b06abb13a44cf9ce290aed75aba3c7a568f7f525bd0be8f2d8f717f65",
       "enabled": true,
       "info": "",
       "button": {
@@ -90,7 +90,7 @@
     {
       "id": "18e2cdf1-8c83-57a7-ac45-dc5958e81b9e",
       "name": "Thanh trạng thái Kim Dung",
-      "sha256": "f7ed941585ff2f9f395ec52917a651538bff10367070a1b5ce08ed37d70d8603",
+      "sha256": "bd369feca1de88598213da3b55810924682e4f4e06e3f4507e65a65e02e49663",
       "enabled": true,
       "info": "",
       "button": {

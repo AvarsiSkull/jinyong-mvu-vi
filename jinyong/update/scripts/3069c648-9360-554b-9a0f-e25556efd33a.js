@@ -1453,9 +1453,9 @@ function compareJinyongVersions(a,b) {
 }
 
 function jinyongRoots(ref) {
-  return ['https://raw.githubusercontent.com/Jzilan/-/'+ref+'/jinyong/',
-    'https://testingcf.jsdelivr.net/gh/Jzilan/-@'+ref+'/jinyong/',
-    'https://cdn.jsdelivr.net/gh/Jzilan/-@'+ref+'/jinyong/'];
+  return ['https://raw.githubusercontent.com/AvarsiSkull/jinyong-mvu-vi/main/jinyong/',
+    'https://testingcf.jsdelivr.net/gh/AvarsiSkull/jinyong-mvu-vi@main/jinyong/',
+    'https://cdn.jsdelivr.net/gh/AvarsiSkull/jinyong-mvu-vi@main/jinyong/'];
 }
 
 // Trên HTTP mạng nội bộ có thể không dùng được Web Crypto. Phân mảnh và kịch bản vẫn dùng chung một SHA-256.
