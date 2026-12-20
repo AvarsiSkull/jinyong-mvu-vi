@@ -726,7 +726,7 @@ function installFloors({hostWindow,chatSurface,readFloor,on,events,cleanup}) {
           for (const update of updates) text+='\n\n'+update.raw;
         }
         const content=renderJinyongProse({
-          "doc,text,streaming,avatarFor,heroNames":[hero,ctx.name1].filter(Boolean),openBattles:state.battles,
+          doc,text,streaming,avatarFor,heroNames:[hero,ctx.name1].filter(Boolean),openBattles:state.battles,
           renderUpdate:(token,index)=>ledger(token,state.updates,index),
           format:source=>formatNative(source,msg,id),
         });

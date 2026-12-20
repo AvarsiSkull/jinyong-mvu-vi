@@ -79,7 +79,7 @@
     {
       "id": "ffdece56-b861-5af0-94cd-499c8432151a",
       "name": "Tầng Kim Dung",
-      "sha256": "317798bc105cd695b1c6aec9ef561720045bd03df7d5ba26c8c13453b4f9ef39",
+      "sha256": "5586b6435de5145ec6949b76778e095d419b20af9e1d02e9eaea44095d959718",
       "enabled": true,
       "info": "",
       "button": {
@@ -90,7 +90,7 @@
     {
       "id": "18e2cdf1-8c83-57a7-ac45-dc5958e81b9e",
       "name": "Thanh trạng thái Kim Dung",
-      "sha256": "3e24169dc515893826d0b97e38885ab83a17e12c8a311b0a815c0a8405d060c4",
+      "sha256": "f7ed941585ff2f9f395ec52917a651538bff10367070a1b5ce08ed37d70d8603",
       "enabled": true,
       "info": "",
       "button": {
